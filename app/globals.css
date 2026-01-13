@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* No global colors; components decide their own colors */
+body {
+  font-family: "Tahoma", "Segoe UI", Arial, sans-serif;
+  overflow: hidden;
+  user-select: none;
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  
+  .xp-window-shadow {
+    box-shadow: 2px 2px 0px 0px rgba(0, 0, 0, 0.3);
+  }
+  
+  .xp-button-shadow {
+    box-shadow: inset -1px -1px #00138c, inset 1px 1px #0831d9, inset -2px -2px #001e95, inset 2px 2px #166aee;
+  }
+
+  .xp-start-button-shadow {
+    box-shadow: 0px 2px 0px 0px rgba(0, 0, 0, 0.3);
+  }
+  
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* XP Specific Colors */
+:root {
+  --xp-blue: #0058e3;
+  --xp-blue-dark: #003096;
+  --xp-green: #3c813c;
+  --xp-green-light: #4fa04f;
+  --xp-orange: #f48420;
+  --xp-silver: #d4d0c8;
+}
+
+/* Authentic XP Font Rendering */
+* {
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border: 1px solid #d4d0c8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4d0c8;
+  border: 2px outset #fff;
+  box-shadow: 1px 1px 0px #000;
+}
+
+::-webkit-scrollbar-button {
+  background: #d4d0c8;
+  border: 2px outset #fff;
+  display: block;
+  width: 16px;
+  height: 16px;
+}
